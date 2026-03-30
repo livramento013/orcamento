@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta Comercial - SP Automa&ccedil;&otilde;es</title>
+    <style>
+        :root {
+            --primary: #00d4ff;
+            --secondary: #0055ff;
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+            --gold: #fbbf24;
+            --silver: #cbd5e1;
+            --bronze: #d97706;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-area h1 { margin: 0; font-size: 28px; color: var(--primary); letter-spacing: 3px; font-weight: 800; }
+        .logo-area span { color: var(--text-muted); font-size: 13px; text-transform: uppercase; }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        @media (max-width: 900px) { .pricing-grid { grid-template-columns: 1fr; } }
+
+        .plan-card {
+            background: rgba(15, 23, 42, 0.4);
+            border: 1px solid #334155;
+            border-radius: 15px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .plan-card:hover { transform: translateY(-10px); border-color: var(--primary); background: rgba(15, 23, 42, 0.7); }
+
+        .plan-header { margin-bottom: 20px; text-align: center; }
+        .plan-header h3 { font-size: 22px; margin: 0; text-transform: uppercase; }
+        .tech-label { font-size: 11px; color: var(--text-muted); letter-spacing: 1px; }
+
+        .price-box {
+            font-size: 30px;
+            font-weight: 800;
+            margin: 20px 0;
+            color: #fff;
+            text-align: center;
+        }
+
+        .price-box span { font-size: 14px; color: var(--text-muted); font-weight: normal; }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 13.5px;
+            flex-grow: 1;
+        }
+
+        .feature-list li {
+            padding: 10px 0 10px 25px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            position: relative;
+        }
+
+        .feature-list li::before {
+            content: "\2192";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .bronze { border-top: 6px solid var(--bronze); }
+        .silver { border-top: 6px solid var(--silver); }
+        .gold { border-top: 6px solid var(--gold); }
+
+        .highlight { background: var(--primary); color: #000; padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 11px; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); }
+
+        .footer-info {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid #334155;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .btn-print {
+            background: var(--primary);
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 800;
+            cursor: pointer;
+            margin-bottom: 20px;
+            float: right;
+            transition: opacity 0.3s;
+        }
+
+        @media print {
+            .btn-print { display: none; }
+            body { background: #fff; color: #000; padding: 0; }
+            .container { box-shadow: none; border: 1px solid #eee; width: 100%; max-width: 100%; }
+            .plan-card { border: 1px solid #ddd !important; color: #000 !important; background: #fff !important; transform: none !important; }
+            .price-box, .plan-header h3 { color: #000 !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <button class="btn-print" onclick="window.print()">Exportar PDF / Imprimir</button>
+
+    <div class="container">
+        <header>
+            <div class="logo-area">
+                <h1>SP AUTOMA&Ccedil;&Otilde;ES</h1>
+                <span>BY PEDRO ALLAN - SISTEMAS INTELIGENTES</span>
+            </div>
+            <div style="text-align: right; font-size: 13px; color: var(--text-muted);">
+                <strong>Emitido em:</strong> 27 de Mar&ccedil;o de 2026<br>
+                <strong>Local:</strong> Mongagu&aacute; - SP
+            </div>
+        </header>
+
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="color: #fff; margin-bottom: 10px;">Proposta T&eacute;cnica de Automa&ccedil;&atilde;o</h2>
+            <p style="color: var(--text-muted);">Solu&ccedil;&otilde;es inteligentes focadas em Ilumina&ccedil;&atilde;o, Climatiza&ccedil;&atilde;o e &Aacute;rea de Lazer.</p>
+        </div>
+
+        <div class="pricing-grid">
+            
+            <div class="plan-card bronze">
+                <div class="plan-header">
+                    <span class="tech-label">INFRAESTRUTURA INVIS&Iacute;VEL (WI-FI)</span>
+                    <h3 style="color: var(--bronze);">Standard</h3>
+                </div>
+                <div class="price-box"><span>R$</span> 5.934,10</div>
+                <ul class="feature-list">
+                    <li><b>Instala&ccedil;&atilde;o de M&oacute;dulos Mini:</b> Preserva os interruptores originais</li>
+                    <li>Automa&ccedil;&atilde;o de 17 Canais de Ilumina&ccedil;&atilde;o</li>
+                    <li>Configura&ccedil;&atilde;o completa em App e Nuvem</li>
+                    <li>Comando de Voz Integrado (Alexa/Google)</li>
+                    <li>Automação de TVs e ar-condicionado em todos os ambientes</li>
+                    <li>Cria&ccedil;&atilde;o de Cenas L&oacute;gicas de Rotina</li>
+                    <li>Monitoramento de Consumo via App</li>
+                </ul>
+            </div>
+
+            <div class="plan-card silver">
+                <div class="highlight">DESIGN MODERNO (WI-FI)</div>
+                <div class="plan-header">
+                    <span class="tech-label">ACABAMENTO EM VIDRO TOUCH</span>
+                    <h3 style="color: var(--silver);">Premium</h3>
+                </div>
+                <div class="price-box"><span>R$</span> 7.249,96</div>
+                <ul class="feature-list">
+                    <li><b>Brinde:</b> 1 Echo Dot Alexa (5&ordf; gera&ccedil;&atilde;o)</li>
+                    <li><b>Interruptores Touch Glass:</b> Design em vidro e LEDs de status</li>
+                    <li><b>Piscina:</b> Comando Motor 220V + Contatora de Seguran&ccedil;a</li>
+                    <li><b>Controle Universal IR:</b> TV e Ar Condicionado (App/Voz)</li>
+                    <li>Automação completa de TVs e ar-condicionado em todos os cômodos</li>
+                    <li>Automa&ccedil;&atilde;o de Ilumina&ccedil;&atilde;o de Arm&aacute;rio (Rel&eacute;)</li>
+                    <li>Cenas Avan&ccedil;adas (Cinema, Festa, Lazer)</li>
+                    <li>Instala&ccedil;&atilde;o e Configura&ccedil;&atilde;o Profissional</li>
+                    <li> Roteador Rede Mesh WIFI 6</li>
+                </ul>
+            </div>
+
+            <div class="plan-card gold">
+                <div class="plan-header">
+                    <span class="tech-label">REDE MESH ZIGBEE 3.0</span>
+                    <h3 style="color: var(--gold);">Master</h3>
+                </div>
+                <div class="price-box"><span>R$</span> 8.349,98</div>
+                <ul class="feature-list">
+                    <li><b>Brinde:</b> 1 Echo Dot Alexa (5&ordf; gera&ccedil;&atilde;o)</li>
+                    <li><b>Tecnologia Zigbee 3.0:</b> Zero interfer&ecirc;ncia no roteador Wi-Fi</li>
+                    <li><b>Gateway Hub Integrado:</b> Processamento local e r&aacute;pido</li>
+                    <li>Interruptores Touch Glass Alta Performance</li>
+                    <li>Automação expandida para TVs, splits de ar-condicionado e portão de garagem</li>
+                    <li><b>Autonomia Offline:</b> Cenas funcionam sem internet</li>
+                    <li>Rede Mesh de alta estabilidade e alcance</li>
+                    <li><b>P&oacute;s-Venda:</b> Treinamento e suporte priorit&aacute;rio</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-info">
+            <div>
+                <strong>Especifica&ccedil;&otilde;es do Projeto:</strong><br>
+                &bull; Motor da piscina protegido por contatora espec&iacute;fica (Seguran&ccedil;a El&eacute;trica).<br>
+                &bull; Configura&ccedil;&atilde;o de 16 pontos de automa&ccedil;&atilde;o conforme levantamento.<br>
+                &bull; Integra&ccedil;&atilde;o com sistemas de &aacute;udio/v&iacute;deo via infravermelho.
+            </div>
+            <div>
+                <strong>Condi&ccedil;&otilde;es Comerciais:</strong><br>
+                &bull; pagamento de acordo com o contrato, Dinheiro, d&eacute;bito, cr&eacute;dito,pix.<br>
+                &bull; Garantia de hardware: 12 meses.<br>
+                &bull; Garantia de instala&ccedil;&atilde;o e configura&ccedil;&atilde;o: 06 meses.
+            </div>
+        </div>
+
+        <footer style="margin-top: 40px; text-align: center; border-top: 1px solid #334155; padding-top: 20px;">
+            <small>SP Automa&ccedil;&otilde;es &amp; Seguran&ccedil;a | Sergio Aparecido e Pedro Allan </small><br>
+            <strong style="font-size: 10px; color: var(--primary);">TECNOLOGIA QUE ELEVA SEU PADR&Atilde;O DE VIDA</strong>
+        </footer>
+    </div>
+
+</body>
+</html>
